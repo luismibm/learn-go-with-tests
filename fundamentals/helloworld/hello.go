@@ -1,12 +1,10 @@
-package playground
-
-import "fmt"
+package helloworld
 
 const englishHelloPrefix = "Hello, "
 const spanishHelloPrefix = "Hola, "
 const frenchHelloPrefix = "Bonjour, "
 
-func Hello(name string, lang string) string {
+func Hello(name, lang string) string {
 	if name == "" {
 		name = "anon"
 	}
@@ -18,8 +16,4 @@ func Hello(name string, lang string) string {
 		prefix = frenchHelloPrefix
 	}
 	return prefix + name
-}
-
-func main() {
-	fmt.Println(Hello("Luismi", "ES"))
 }
